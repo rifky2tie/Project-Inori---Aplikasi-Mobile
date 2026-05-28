@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bmuda"
+    android:paddingStart="32dp"  android:paddingEnd="32dp"    tools:context=".Welcome.Welcome1Fragment">
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/imageFilterView4"
+        android:layout_width="199dp"
+        android:layout_height="146dp"
+        app:srcCompat="@drawable/logoasli"
+        app:layout_constraintVertical_chainStyle="packed"  app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="Transaksi Aman, Hidup Tenang!"
+        android:textSize="28sp"
+        android:textColor="@android:color/black"  android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/imageFilterView4"
+        app:layout_constraintBottom_toTopOf="@+id/textView7"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"  android:gravity="center"
+        android:lineSpacingExtra="4dp"  android:text="Nikmati kemudahan mengelola saldo dan membeli token listrik langsung dari satu aplikasi. Cepat, aman, dan praktis tanpa perlu keluar rumah"
+        android:textSize="17sp"
+        android:textColor="#333333"  app:layout_constraintTop_toBottomOf="@+id/textView3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.1" />
+</androidx.constraintlayout.widget.ConstraintLayout>

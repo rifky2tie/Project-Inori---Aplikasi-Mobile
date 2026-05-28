@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:background="@drawable/onnximg"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Bagaimana Model Disimpan dalam Format .onnx"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Model disimpan dalam satu file dengan ekstensi .onnx. Format ini adalah file biner yang menggunakan standar Protocol Buffers (protobuf) dan terdiri dari tiga komponen utama:"
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nModel Metadata"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Bagian ini berisi informasi umum tentang model, seperti:\n- ir_version: Versi standar ONNX yang digunakan.\n- producer_name: Nama alat atau framework yang menghasilkan model (misalnya, pytorch).\n- doc_string: Deskripsi singkat model."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:text="\nGrafik Komputasi (Graph)"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Ini adalah inti dari file .onnx, yang mendefinisikan struktur model.\n- Input dan Output: Mendefinisikan bentuk (shape) dan jenis data (data type) dari tensor input yang diharapkan model dan tensor output yang akan dihasilkan.\n- Nodes (Operator): Daftar semua operasi matematika yang dilakukan model (misalnya, Add, MatMul, Softmax). Setiap node mereferensikan weight dan bias yang diperlukan.\n- Value Info: Deskripsi tentang tensor-tensor perantara (hasil dari setiap operasi) yang mengalir melalui grafik."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:text="\nInisialisasi (Weights/Parameters)"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Bagian ini menyimpan semua parameter yang telah dilatih (bobot (weights) dan bias) yang diperlukan oleh node dalam grafik.\n- Parameter ini diserialisasi sebagai data biner (tensor mentah) dan ditempatkan di dalam file .onnx.\n- Ketika runtime memuat file .onnx, ia akan mengambil parameter ini dan memasukkannya ke dalam node yang sesuai di grafik."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+</ScrollView>

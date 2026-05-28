@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:background="@drawable/onnximg"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Konversi Model ke ONNX"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+
+        <TextView
+            android:text="\nProses konversi model ke ONNX berbeda-beda tergantung pada framework asalnya, tetapi prinsip intinya adalah melacak (tracing) struktur model menjadi format grafik komputasi ONNX yang standar."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nPyTorch (Menggunakan torch.onnx.export)"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="PyTorch menggunakan metode tracing atau scripting untuk menghasilkan grafik."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nTensorFlow/Keras (Menggunakan tf2onnx)"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Konversi dari TensorFlow biasanya melibatkan tools pihak ketiga seperti tf2onnx karena TensorFlow menggunakan format grafiknya sendiri."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nScikit-learn (Menggunakan skl2onnx)"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Scikit-learn model (klasifikasi, regresi, clustering) memerlukan pustaka khusus, yaitu skl2onnx"
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+
+    </LinearLayout>
+</ScrollView>

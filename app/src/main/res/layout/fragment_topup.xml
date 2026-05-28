@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".FragmentTopup">
+
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How would you like to top up your Balance ?"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        style="@style/SectionTitle"
+        android:text="BANK TRANSFER" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/BankCard">
+            <LinearLayout style="@style/PaymentItemContainer">
+                <ImageView
+                    style="@style/BankIcon"
+                    android:src="@drawable/bca" /> <TextView
+                style="@style/PaymentItemLabel"
+                android:text="BCA" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/BankCard">
+            <LinearLayout style="@style/PaymentItemContainer">
+                <ImageView
+                    style="@style/BankIcon"
+                    android:src="@drawable/bri" /> <TextView
+                style="@style/PaymentItemLabel"
+                android:text="BRI" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/BankCard">
+            <LinearLayout style="@style/PaymentItemContainer">
+                <ImageView
+                    style="@style/BankIcon"
+                    android:src="@drawable/bni" /> <TextView
+                style="@style/PaymentItemLabel"
+                android:text="BNI" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/BankCard">
+            <LinearLayout style="@style/PaymentItemContainer">
+                <ImageView
+                    style="@style/BankIcon"
+                    android:src="@drawable/cimb" /> <TextView
+                style="@style/PaymentItemLabel"
+                android:text="CIMB" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </GridLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="See other Bank"
+        android:textColor="@color/blue"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"/>
+
+    <TextView
+        style="@style/SectionTitle"
+        android:text="OTHER E-WALLET" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/dana" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/sppay" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/gopay" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/ovo" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/isaku" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/linkaja" /> </com.google.android.material.card.MaterialCardView>
+
+    </GridLayout>
+
+    <TextView
+        style="@style/SectionTitle"
+        android:text="MERCHANT" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3">
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/alfamart" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/circlek" /> </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/EwalletCard">
+            <ImageView
+                style="@style/EwalletIcon"
+                android:src="@drawable/indomaret" /> </com.google.android.material.card.MaterialCardView>
+
+    </GridLayout>
+
+</LinearLayout>
+</ScrollView>

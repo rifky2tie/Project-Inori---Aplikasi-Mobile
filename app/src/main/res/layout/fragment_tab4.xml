@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+
+    android:layout_width="match_parent"
+    android:background="@drawable/onnximg"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Dataset untuk Project Tiket"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:text="\nDataset yang Digunakan"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Project ini menggunakan dataset berbentuk riwayat transaksi harian e-wallet dan pembelian token listrik. Setiap baris data mewakili 1 hari aktivitas pengguna, seperti jumlah transaksi top-up, pembayaran tagihan listrik, pembelian token PLN, dan aktivitas pengguna lainnya seperti login dan penggunaan promo.\nContoh dataset minimal:\ndate | day_of_week | total_topup | token_purchase | bill_payment |
+avg_topup_amount | promo_usage | active_users | app_opens | transactions_total
+2025-01-01 | 3 | 1530 | 820 | 410 | 52.000 | 112 | 8920 | 12030 | 2760
+2025-01-02 | 4 | 1480 | 790 | 430 | 50.500 | 130 | 9010 | 12590 | 2730
+2025-01-03 | 5 | 1620 | 860 | 450 | 53.200 | 95  | 8800 | 11800 | 2930
+2025-01-04 | 6 | 1700 | 910 | 470 | 55.000 | 140 | 9400 | 13210 | 3080
+2025-01-05 | 7 | 1750 | 920 | 480 | 56.000 | 150 | 9550 | 14020 | 3150"
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nMengapa Dataset Ini Dipilih?"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Dataset ini dipilih karena mencakup faktor-faktor utama yang memengaruhi transaksi e-wallet dan pembelian token listrik, mulai dari aktivitas pengguna (active_users, app_opens), kebiasaan top-up (total_topup, avg_topup_amount), pembelian token listrik (token_purchase), pengaruh event atau promo (promo_usage), hingga siklus harian (day_of_week)—yang semuanya sangat relevan untuk memprediksi jumlah transaksi besok."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:text="\nPenjelasan Fitur (Input Features)"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="- Fitur Temporal : date, day_of_week → pola aktivitas berdasarkan hari.\n- Fitur Pengguna: active_users, app_opens → mengukur tingkat penggunaan aplikasi.\n- Fitur Transaksi E-Wallet: total_topup dan avg_topup_amount → jumlah dari topup yang dilakukan pengguna\n- Fitur Token Listrik: token_purchase dan bill_payment → menghitung pembelian token listrik\n- Fitur Marketing: promo_usage → promo biasanya meningkatkan aktivitas transaksi."
+            android:textColor="@color/white" />
+
+        <TextView
+            android:text="\nOutput"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="transactions_total: Jumlah total transaksi e-wallet dan token listrik yang diprediksi terjadi pada hari"
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+
+
+        <TextView
+            android:text="\nPeran ONNX dalam Project:"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="ONNX digunakan sebagai format model universal sehingga model machine learning yang dilatih di Python dapat dijalankan di Android, backend server, maupun web tanpa perlu meng-install TensorFlow atau PyTorch; ONNX Runtime kemudian menerima fitur input seperti jumlah top-up dan pembelian token, menjalankan inference pada graph model, dan menghasilkan prediksi transaksi secara cepat dan ringan."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">fish_pendapat</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string-array name="agama">
+        <item>Islam</item>
+        <item>Kristen</item>
+        <item>Budha</item>
+        <item>Hindu</item>
+        <item>atheis</item>
+    </string-array>
+
+    <string-array name="bank_list">
+        <item>Choose bank</item>
+        <item>BCA</item>
+        <item>Mandiri</item>
+        <item>BRI</item>
+        <item>BNI</item>
+    </string-array>
+</resources>
+

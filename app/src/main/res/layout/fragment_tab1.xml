@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/onnximg"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Apa itu ONNX?"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="ONNX (Open Neural Network Exchange) adalah format standar terbuka yang digunakan untuk menyimpan dan menjalankan model Machine Learning lintas platform."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nTujuan ONNX:"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:text="- Membuat model ML mudah dipindahkan antar framework.\n- Mempercepat deployment.\n- Mengurangi ketergantungan framework."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nManfaat:"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="- Fleksibilitas Framework: Pengembang dapat memilih framework terbaik untuk pelatihan (misalnya PyTorch karena kemudahan debugging) dan framework terbaik untuk deployment (deployment)\n- Optimasi Hardware: Format ONNX dapat digunakan oleh berbagai akselerator hardware dan runtime yang secara spesifik dioptimalkan untuk performa tinggi, seperti ONNX Runtime, yang memberikan peningkatan kecepatan inferensi.\n - Standarisasi: Menyediakan definisi standar untuk operator (misalnya Conv, ReLU, MaxPool) dan jenis data grafis komputasi."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="\nFormat Model:"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="ONNX menyimpan model machine learning sebagai grafik komputasi (computation graph) yang terstruktur dalam format Protocol Buffers dari Google. Grafiknya terdiri dari:\n - Nodes (Simpul): Merepresentasikan operator (seperti konvolusi, aktivasi, dll.).
+            \n - Edges (Tepi): Merepresentasikan tensor (data) yang mengalir antar operator."
+            android:layout_width="match_parent"
+            android:textColor="@color/white"
+            android:layout_height="wrap_content"/>
+
+
+
+    </LinearLayout>
+
+</ScrollView>

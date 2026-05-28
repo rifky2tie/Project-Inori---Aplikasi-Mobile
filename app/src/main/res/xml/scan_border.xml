@@ -1,0 +1,84 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Dark overlay background -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" />
+
+    <!-- Scan area container -->
+    <FrameLayout
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_gravity="center">
+
+        <!-- Transparent center (scan area) -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent" />
+
+        <!-- Corner borders -->
+        <!-- Top Left -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="4dp"
+            android:layout_gravity="top|start"
+            android:background="#4CAF50" />
+
+        <View
+            android:layout_width="4dp"
+            android:layout_height="60dp"
+            android:layout_gravity="top|start"
+            android:background="#4CAF50" />
+
+        <!-- Top Right -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="4dp"
+            android:layout_gravity="top|end"
+            android:background="#4CAF50" />
+
+        <View
+            android:layout_width="4dp"
+            android:layout_height="60dp"
+            android:layout_gravity="top|end"
+            android:background="#4CAF50" />
+
+        <!-- Bottom Left -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="4dp"
+            android:layout_gravity="bottom|start"
+            android:background="#4CAF50" />
+
+        <View
+            android:layout_width="4dp"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom|start"
+            android:background="#4CAF50" />
+
+        <!-- Bottom Right -->
+        <View
+            android:layout_width="60dp"
+            android:layout_height="4dp"
+            android:layout_gravity="bottom|end"
+            android:background="#4CAF50" />
+
+        <View
+            android:layout_width="4dp"
+            android:layout_height="60dp"
+            android:layout_gravity="bottom|end"
+            android:background="#4CAF50" />
+
+        <!-- Optional: Border outline -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/scan_border_outline" />
+
+    </FrameLayout>
+
+</FrameLayout>
